@@ -1,0 +1,4 @@
+# Learning workflow — owner review
+Problem: learners need to turn a request into a clear, verifiable task. Approach: use Mission Formation and adaptive delivery with approved scope and evidence.
+Evidence: README describes a pilot candidate, not production certification. Distinguish a deterministic demonstration from independent learner adoption.
+Next step: prepare a short overview (problem, approach, evidence, next step), using only synthetic examples or already-public materials; owner validates before sharing. Keep learner information and internal operational records in approved private storage. No changes to runtime, deployment or user data.
